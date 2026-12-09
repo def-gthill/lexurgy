@@ -63,10 +63,10 @@ class TestBoundaries : StringSpec({
             """.trimIndent()
         )
 
-        ch("pant") shouldBe "pãt".normalizeCompose()
-        ch("sen") shouldBe "sẽ".normalizeCompose()
-        ch("senon") shouldBe "senõ".normalizeCompose()
-        ch("senont") shouldBe "senõt".normalizeCompose()
+        ch("pant") shouldBe "pãt"
+        ch("sen") shouldBe "sẽ"
+        ch("senon") shouldBe "senõ"
+        ch("senont") shouldBe "senõt"
         ch("senonet") shouldBe "senonet"
 
         val ch2 = lsc(
